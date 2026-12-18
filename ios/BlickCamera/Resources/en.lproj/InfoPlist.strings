@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Blick Camera";
+"NSCameraUsageDescription" = "Blick Camera uses the system camera to take photos and videos that are saved to the Blick Camera album.";
+"NSMicrophoneUsageDescription" = "The microphone records sound while you shoot video with the system camera.";
+"NSPhotoLibraryAddUsageDescription" = "Blick Camera saves exported photos and videos to your library and the Blick Camera album.";
+"NSPhotoLibraryUsageDescription" = "Blick Camera shows your photos and videos so you can edit, export and share them. Originals are never modified.";
